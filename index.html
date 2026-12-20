@@ -530,14 +530,14 @@ footer .foot-brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px
   <div>
    <p class="avatar-kicker">Notre avatar te propose</p>
    <h2 id="avatar-accessoires-title">Des posts et des réels pour faire vivre la page ✨</h2>
-   <p>Attends, ne passe pas ! 👀 Choisis une idée de post ou de réel, copie le texte, puis publie-le quand tu veux. Rien n’est publié automatiquement sur les réseaux.</p>
+   <p>✨ Laisse notre avatar te proposer une idée raffinée. Choisis un post ou un réel, copie le texte, puis publie-le quand tu veux. Rien n’est publié automatiquement sur les réseaux.</p>
    <div class="avatar-actions">
     <button type="button" class="primary" data-avatar-kind="post">💡 Idée de post</button>
     <button type="button" data-avatar-kind="reel">🎬 Idée de réel</button>
     <button type="button" data-avatar-copy>Copier le texte</button>
    </div>
    <div class="avatar-idea" data-avatar-idea aria-live="polite"></div>
-   <p class="avatar-note">Astuce : 1 post + 1 réel + 1 story par jour, avec une accroche qui fait arrêter dès les premières secondes.</p>
+   <p class="avatar-note">Astuce luxe : 1 post + 1 réel + 1 story par jour, avec une accroche élégante qui fait arrêter dès les premières secondes.</p>
   </div>
  </div>
 </section>
@@ -676,8 +676,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script>
 /* avatar-accessoires-v1 */
 (function(){
- var ideas={"post": ["Attends, ne passe pas ! 👀\\n✨ LE SAC QUI FINIT LA TENUE ✨\\nTu choisis quelle couleur pour compléter ton look : noir intemporel ou une couleur qui attire tous les regards ?\\nRéponds en commentaire 👇\\n#JRShop972luxe #Martinique #Accessoires #LuxeAccessible", "Tu fais cette erreur avec tes accessoires ? 👀\\n✨ 3 DÉTAILS QUI CHANGENT TOUT ✨\\nUn sac structuré, une touche dorée et une pièce qui te ressemble.\\nLequel tu portes le plus souvent ?\\n#JRShop972luxe #Martinique #Mode972", "Attends, regarde ce détail ! ✨\\n👜 NOUVELLE INSPIRATION ACCESSOIRES 👜\\nÉlégant, pratique et facile à porter au quotidien comme en soirée.\\nTu le porterais avec quelle tenue ?\\n#JRShop972luxe #Sacs #Accessoires972"], "reel": ["🎬 RÉEL — 15 SECONDES\\n0-2 s : « Attends, ne passe pas ! » face caméra, sac en main.\\n3-8 s : montre le sac de près, puis porté avec la tenue.\\n9-13 s : « Le luxe à prix accessible, en Martinique, DOM et France. »\\nFin : « Écris SAC en commentaire ! »", "🎬 RÉEL — AVANT / APRÈS TENUE\\n0-2 s : « Tu trouves ta tenue trop simple ? »\\n3-9 s : ajoute le sac et l’accessoire doré, plan serré sur les détails.\\n10-15 s : sourire face caméra : « Voilà la touche qui change tout. Tu valides ? »", "🎬 RÉEL — QUESTION DU JOUR\\n0-2 s : « Attends, choisis vite ! »\\n3-10 s : présente deux couleurs ou deux modèles, un dans chaque main.\\n11-15 s : « Team noir ou team couleur ? Réponds en commentaire ! »"]};
- var box=document.querySelector('[data-avatar-idea]');
+ var ideas={"post": ["Attends, ne passe pas ! 👀\n✨ LE SAC QUI SUBLIME TA TENUE ✨\nUne silhouette élégante, une touche dorée, et ton look devient inoubliable.\nTu choisis quelle couleur : noir intemporel ou une teinte qui attire tous les regards ?\nRéponds en commentaire 👇\nCommande en message privé 💌\n#JRShop972luxe #Martinique #Accessoires #LuxeAccessible", "Tu veux élever ton look en quelques secondes ? ✨\n👜 LES DÉTAILS QUI FONT LE LUXE 👜\nUn sac structuré, une finition dorée, une pièce choisie avec soin en Martinique.\nLequel porterais-tu le plus souvent, au quotidien ou en soirée ?\nCommande en message privé 💌\n#JRShop972luxe #Martinique #Mode972 #LuxeAccessible", "Attends, regarde cette élégance ! ✨\n💗 NOUVELLE INSPIRATION JR SHOP 972 LUXE 💗\nRaffiné, pratique et facile à porter, du quotidien à la soirée.\nTu l’associerais à quelle tenue ?\nCommande en message privé 💌\n#JRShop972luxe #Sacs #Accessoires972 #Martinique"], "reel": ["🎬 RÉEL — 15 SECONDES\n0-2 s : « Attends, ne passe pas ! » sourire face caméra, sac à la main.\n3-8 s : montre le sac de près, puis porté avec la tenue.\n9-13 s : « Le luxe à prix accessible, livraison Martinique, DOM et France. »\nFin : « Écris SAC en commentaire ! »", "🎬 RÉEL — LA TOUCHE FINALE\n0-2 s : « Ta tenue mérite mieux ? »\n3-9 s : ajoute le sac et la touche dorée, plan serré sur les détails.\n10-15 s : sourire face caméra : « Voilà l’élégance qui change tout. Tu valides ? »", "🎬 RÉEL — QUESTION DU JOUR\n0-2 s : « Attends, choisis vite ! »\n3-10 s : présente deux couleurs ou deux modèles, un dans chaque main.\n11-15 s : « Team noir intemporel ou team couleur lumineuse ? Réponds en commentaire ! »"]}; var box=document.querySelector('[data-avatar-idea]');
  var copy=document.querySelector('[data-avatar-copy]');
  var idx={post:0,reel:0};
  function show(kind){box.textContent=ideas[kind][idx[kind]%ideas[kind].length];idx[kind]++;copy.textContent='Copier le texte';}
