@@ -492,6 +492,11 @@ footer .foot-brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px
 </style>
 </head>
   <body>
+<!-- frais-livraison-visible-v2 -->
+<div id="frais-livraison-banner" style="background:#fff3d6;color:#5b2333;border-bottom:2px solid #d4af37;padding:10px 14px;text-align:center;font-family:Arial,sans-serif;font-size:15px;font-weight:700;line-height:1.4"><a href="#frais-livraison-waiade" style="color:#5b2333;text-decoration:underline">🚚 Frais de livraison : Martinique 12 € · Guadeloupe/Guyane dès 10,90 € · France dès 16,90 € · offerte dès 200 € — voir le détail ↓</a></div>
+<script>(function(){var NOTE="Précommande 2 à 3 semaines · + frais de livraison : Martinique 12 € · Guadeloupe/Guyane dès 10,90 € · France dès 16,90 € · offerte dès 200 € d&#x27;achat";function add(){document.querySelectorAll('p,div,span,strong').forEach(function(el){if(el.dataset.fraisDone)return;var t=(el.textContent||'').trim();if(t.length>42)return;if(!/^\d{1,4}[,.]\d{2}\s*€/.test(t))return;if(el.closest('#frais-livraison-waiade,#frais-livraison-banner'))return;if(el.querySelector('p,div'))return;el.dataset.fraisDone='1';var n=document.createElement('p');n.className='frais-livraison-note';n.style.cssText='font-size:13px;color:#6b4a2f;margin:4px 0 10px;line-height:1.4;font-family:Arial,sans-serif';n.innerHTML=NOTE+' <a href="#frais-livraison-waiade" style="color:#8a5a33;text-decoration:underline">détail</a>';el.insertAdjacentElement('afterend',n);});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();setTimeout(add,800);setTimeout(add,2500);try{new MutationObserver(function(){clearTimeout(window.__fraisT);window.__fraisT=setTimeout(add,400);}).observe(document.body,{childList:true,subtree:true});}catch(e){}})();</script>
+<!-- /frais-livraison-visible-v2 -->
+
     <div class="banner">Livraison <strong>Martinique · DOM · France</strong> — commande en message privé</div>
 
     <header class="hero">
@@ -686,14 +691,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 </script>
 
-<section id="frais-livraison-waiade" style="max-width:980px;margin:32px auto;padding:24px 20px;background:#fff8f2;color:#24151c;border:2px solid #d4af37;border-radius:20px;font-family:Arial,sans-serif;line-height:1.55">
-<h2 style="text-align:center;color:#b03060;margin:0 0 16px">🚚 FRAIS D'ENVOI &amp; LIVRAISON</h2>
-<p><strong>Martinique — livraison locale (97200, 97232) :</strong> 12,00 €, secteur Lamentin, Fort-de-France et Ducos uniquement, sous 48h (2 jours après la commande).</p>
+<section id="frais-livraison-waiade" style="max-width:980px;margin:32px auto;padding:24px 20px;background:#fff8f2;color:#4a2432;border:2px solid #d4af37;border-radius:20px;font-family:Arial,sans-serif;line-height:1.55">
+<h2 style="text-align:center;margin:0 0 16px">🚚 FRAIS D'ENVOI &amp; LIVRAISON</h2>
+<p><strong>Précommande accessoires :</strong> délai 2 à 3 semaines, paiement à la commande, suivi de livraison.</p><p><strong>Martinique — livraison locale (97200, 97232) :</strong> 12,00 €, secteur Lamentin, Fort-de-France et Ducos uniquement, sous 48h (2 jours après la commande).</p>
 <p><strong>Guadeloupe &amp; Guyane :</strong> 0 à 0,5 kg : 10,90 € · 0,5 à 2 kg : 14,90 € · 2 à 5 kg : 17,90 € · 5 kg et plus : 27,90 €.</p>
 <p><strong>France métropolitaine — Colissimo suivi :</strong> 0 à 1 kg : 16,90 € · 1 kg et plus : 19,90 €. Délai indicatif : 15 à 20 jours après l'expédition, hors jours fériés et délais de douane.</p>
-<p><strong>Retrait :</strong> après confirmation de votre commande en message privé. Lieu : JR Cosmetics, 97232 Main Propre. Frais de préparation / livraison : 12 € hors site.</p>
-<p style="text-align:center;font-weight:bold">Commande et confirmation : message privé</p>
-</section>
+<p><strong>Livraison offerte dès 200 € d'achat.</strong></p><p><strong>Retrait :</strong> après confirmation de ta commande en message privé. Frais de préparation / livraison : 12 € hors site.</p>
+<p>Commande et confirmation : message privé.</p></section>
 <!-- JR-CATEGORIES-V1 -->
 <style>
 #jr-catbar{position:sticky;top:0;z-index:9999;display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:10px 12px;background:#fff0f5;border-bottom:2px solid #d6336c}
